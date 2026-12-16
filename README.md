@@ -33,13 +33,13 @@ autonomous-cloud-resilience/
 > **No AWS required.** `USE_MOCK_SQS=1` (default) uses an in-memory queue.
 
 ```bash
-# 1. Install dependencies
-pip install -r requirements.txt
 
-# 2. Run the controller (trains models, then starts live loop)
+1. pip install -r requirements.txt
+
+2. Run the controller (trains models, then starts live loop)
 python -m controller.controller
 
-# 3. In separate terminals, run node agents
+3. In separate terminals, run node agents
 python -m node.node_agent --node-id N1
 python -m node.node_agent --node-id N2
 python -m node.node_agent --node-id N3
